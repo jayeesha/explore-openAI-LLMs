@@ -1,0 +1,32 @@
+{
+  "name": "openai-experiments",
+  "version": "1.0.0",
+  "description": "Exploring OpenAI APIs with Node.js — chat, function calling, RAG pipelines, and semantic search using LangChain.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "chat": "node chat.js",
+    "search": "node search.js",
+    "rag": "node documentQA.js",
+    "functions": "node functions.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@danielxceron/youtube-transcript": "^1.2.6",
+    "@langchain/classic": "^1.0.19",
+    "@langchain/community": "^1.1.17",
+    "@langchain/core": "^1.1.27",
+    "@langchain/openai": "^1.2.9",
+    "@langchain/textsplitters": "^1.0.1",
+    "advanced-calculator": "^1.1.1",
+    "dotenv": "^16.6.1",
+    "langchain": "^1.2.25",
+    "openai": "^4.104.0",
+    "pdf-parse": "^1.1.4",
+    "youtube-transcript": "^1.2.1",
+    "youtubei.js": "^16.0.1"
+  }
+}
