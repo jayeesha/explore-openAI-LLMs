@@ -5,6 +5,7 @@ A collection of hands-on experiments exploring the OpenAI API and LangChain in N
 ## Experiments
 
 ### 1. Basic Chat Completion (`index.js`)
+
 A minimal example of calling the OpenAI Chat Completions API with a system prompt and a user message.
 
 ```bash
@@ -14,6 +15,7 @@ npm start
 ---
 
 ### 2. Interactive CLI Chatbot (`chat.js`)
+
 A multi-turn conversational chatbot in the terminal. Maintains full conversation history across turns.
 
 ```bash
@@ -24,8 +26,9 @@ Type `exit` to end the session.
 
 ---
 
-### 3. Function Calling — Math Calculator (`functions.js`)
-Demonstrates OpenAI's function calling feature. The model decides when to invoke a `calculate` function and interprets the result to answer math questions.
+### 3. Tool Calling — Math Calculator (`functions.js`)
+
+Demonstrates OpenAI's tool calling feature. The model decides when to invoke a `calculate` function and interprets the result to answer math questions.
 
 ```bash
 npm run functions "What is 12% of 550 plus the square root of 144?"
@@ -34,7 +37,9 @@ npm run functions "What is 12% of 550 plus the square root of 144?"
 ---
 
 ### 4. RAG Pipeline — Document Q&A (`documentQA.js`)
+
 A Retrieval-Augmented Generation (RAG) pipeline that answers questions grounded in two sources:
+
 - A YouTube video transcript
 - A local PDF document
 
@@ -47,6 +52,7 @@ npm run rag "What are the main topics covered?"
 ---
 
 ### 5. Semantic Search — Movie Recommendations (`search.js`)
+
 A semantic movie recommendation engine. Queries are embedded and matched against a movie database using cosine similarity — no keyword matching required.
 
 ```bash
